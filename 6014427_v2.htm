@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<title>Triángulo con DDA y Bresenham</title>
+
+<script src="6014427_v2.js"></script>
+
+</head>
+
+<body>
+
+<h2>Triángulo usando DDA o Bresenham v2</h2>
+
+Punto 1
+X <input type="number" id="x1">
+Y <input type="number" id="y1">
+
+<br><br>
+
+Punto 2
+X <input type="number" id="x2">
+Y <input type="number" id="y2">
+
+<br><br>
+
+Punto 3
+X <input type="number" id="x3">
+Y <input type="number" id="y3">
+
+<br><br>
+
+Método de línea
+
+<select id="method">
+<option value="dda">DDA</option>
+<option value="bresenham">Bresenham</option>
+</select>
+
+<br><br>
+
+<button onclick="procesar()">Dibujar</button>
+
+<h3 id="resultado"></h3>
+
+<br>
+
+<canvas id="canvas" width="500" height="500" style="border:1px solid black"></canvas>
+
+</body>
+</html>
